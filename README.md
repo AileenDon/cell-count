@@ -1,6 +1,6 @@
 # Immune Cell Population Analysis
 
-**Live dashboard:** [cell-count-analysis-aileendon.streamlit.app](https://cell-count-analysis-aileendon.streamlit.app/)
+**Live dashboard:** [cell-count-aileendon.streamlit.app](https://cell-count-aileendon.streamlit.app/)
 
 This project loads clinical-trial cell counts into SQLite, calculates immune-cell
 relative frequencies, compares miraclib responders with non-responders, and
